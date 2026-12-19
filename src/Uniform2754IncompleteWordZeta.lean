@@ -1,5 +1,5 @@
 import Uniform2754IncompleteWord
-import Mathlib.Data.NNRat.BigOperators
+import Mathlib.Algebra.Polynomial.Coeff
 /-!
 The word table of the Incomplete suffix in closed form, through the superset sum over failure
 masks (judeallred-f1, CH40b).

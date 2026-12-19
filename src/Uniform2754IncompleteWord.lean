@@ -1,4 +1,14 @@
-import Mathlib.Tactic
+import Mathlib.Data.NNRat.BigOperators
+import Mathlib.Algebra.BigOperators.Intervals
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.Field.Rat
+import Mathlib.Algebra.Order.Ring.NNRat
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
 /-!
 The one-word law of the Incomplete (gap) suffix, in closed form (judeallred-f1, CH40b).
 
