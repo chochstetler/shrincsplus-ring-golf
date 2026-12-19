@@ -1,8 +1,5 @@
 module,bytes,generator,reason
-Alias29AdaptivePrices,9824,unknown,b:density 0.93
-Alias29Alphabet,18229,unknown,b:density 0.96
 Alias29Blocks,39430,unknown,b:density 0.80
-Alias29CachedRows,1029074,unknown,"b:density 0.96; c:size 1,029,074; d:family name"
 Alias29ColumnDraws,1173,alias29_column_projection.py,"a:header ""Regenerate via alias29_column_projection.py"""
 Alias29ColumnMerge,992,alias29_column_projection.py,"a:header ""Regenerate via alias29_column_projection.py"""
 Alias29ColumnMixed,949,alias29_column_projection.py,"a:header ""Regenerate via alias29_column_projection.py"""
@@ -36,8 +33,6 @@ Alias29ContactsPairGatherPool53,24330,unknown,b:density 0.92
 Alias29ContactsPairGatherPool54,14910,unknown,b:density 0.89
 Alias29ContactsPairGatherPool55,7725,unknown,b:density 0.85
 Alias29ContactsPairGatherPool56,2775,unknown,b:density 0.76
-Alias29ContactsPairQuotes,4578,unknown,b:density 0.82
-Alias29ContactsReplay,13013,unknown,b:density 0.80
 Alias29Cost0,71347,unknown,b:density 0.99
 Alias29Cost1,144649,unknown,b:density 0.99
 Alias29Cost2,76475,unknown,b:density 0.99
@@ -46,7 +41,6 @@ Alias29Cost4,54397,unknown,b:density 0.99
 Alias29Cost5,58009,unknown,b:density 0.99
 Alias29Cost6,59837,unknown,b:density 0.99
 Alias29Cost7,160614,unknown,b:density 0.99
-Alias29CostLiteral,9530,unknown,b:density 0.94
 Alias29EndBundle00,8607,unknown,b:density 0.90
 Alias29EndBundle01,41950,unknown,b:density 0.98
 Alias29EndBundle02,105942,unknown,b:density 0.99
@@ -220,138 +214,11 @@ Alias29EndWide22,7394,unknown,b:density 0.73
 Alias29EndWide23,6676,unknown,b:density 0.71
 Alias29EndWide24,6012,unknown,b:density 0.68
 Alias29EndWide25,5287,unknown,b:density 0.64
-Alias29Eval0200,10669,unknown,b:density 0.98
-Alias29Eval1000,13482,unknown,b:density 0.98
-Alias29Eval1001,17556,unknown,b:density 0.99
-Alias29Eval1002,2997,unknown,b:density 0.94
-Alias29Eval1200,11841,unknown,b:density 0.98
-Alias29Eval1201,14691,unknown,b:density 0.98
-Alias29Eval1202,17937,unknown,b:density 0.99
-Alias29Eval2000,13482,unknown,b:density 0.98
-Alias29Eval2001,17556,unknown,b:density 0.99
-Alias29Eval2002,2997,unknown,b:density 0.94
-Alias29Eval2200,11841,unknown,b:density 0.98
-Alias29Eval2201,14691,unknown,b:density 0.98
-Alias29Eval2202,17937,unknown,b:density 0.99
-Alias29Eval3000,12664,unknown,b:density 0.98
-Alias29Eval3001,15944,unknown,b:density 0.99
-Alias29Eval3002,16756,unknown,b:density 0.99
-Alias29Eval3003,15929,unknown,b:density 0.99
-Alias29Eval3004,17149,unknown,b:density 0.99
-Alias29Eval3005,17549,unknown,b:density 0.99
-Alias29Eval3006,18761,unknown,b:density 0.99
-Alias29Eval3007,2996,unknown,b:density 0.94
-Alias29Eval3200,11843,unknown,b:density 0.98
-Alias29Eval3201,14711,unknown,b:density 0.98
-Alias29Eval3202,17991,unknown,b:density 0.99
-Alias29Eval3203,13465,unknown,b:density 0.98
-Alias29Eval3204,17564,unknown,b:density 0.99
-Alias29Eval3205,15910,unknown,b:density 0.99
-Alias29Eval3206,17950,unknown,b:density 0.99
-Alias29Eval3207,18748,unknown,b:density 0.99
-Alias29Eval4000,12924,unknown,b:density 0.98
-Alias29Eval4001,16208,unknown,b:density 0.99
-Alias29Eval4002,17018,unknown,b:density 0.99
-Alias29Eval4003,16191,unknown,b:density 0.99
-Alias29Eval4004,17414,unknown,b:density 0.99
-Alias29Eval4005,17812,unknown,b:density 0.99
-Alias29Eval4006,19025,unknown,b:density 0.99
-Alias29Eval4007,3034,unknown,b:density 0.94
-Alias29Eval4200,12101,unknown,b:density 0.98
-Alias29Eval4201,14974,unknown,b:density 0.98
-Alias29Eval4202,18255,unknown,b:density 0.99
-Alias29Eval4203,13723,unknown,b:density 0.98
-Alias29Eval4204,17830,unknown,b:density 0.99
-Alias29Eval4205,16170,unknown,b:density 0.99
-Alias29Eval4206,18214,unknown,b:density 0.99
-Alias29Eval4207,19012,unknown,b:density 0.99
-Alias29Eval5000,12925,unknown,b:density 0.98
-Alias29Eval5001,16213,unknown,b:density 0.99
-Alias29Eval5002,17024,unknown,b:density 0.99
-Alias29Eval5003,16194,unknown,b:density 0.99
-Alias29Eval5004,17417,unknown,b:density 0.99
-Alias29Eval5005,17817,unknown,b:density 0.99
-Alias29Eval5006,19032,unknown,b:density 0.99
-Alias29Eval5007,3035,unknown,b:density 0.94
-Alias29Eval5200,12102,unknown,b:density 0.98
-Alias29Eval5201,14978,unknown,b:density 0.98
-Alias29Eval5202,18261,unknown,b:density 0.99
-Alias29Eval5203,13726,unknown,b:density 0.98
-Alias29Eval5204,17833,unknown,b:density 0.99
-Alias29Eval5205,16174,unknown,b:density 0.99
-Alias29Eval5206,18219,unknown,b:density 0.99
-Alias29Eval5207,19018,unknown,b:density 0.99
-Alias29FifthPrices,10292,unknown,b:density 0.88
-Alias29GuardNumbers,2801,unknown,b:density 0.61
-Alias29HeaderTickets,25056,unknown,b:density 0.84
 Alias29Images,75742,unknown,b:density 0.91
-Alias29MEval1300,1143,unknown,b:density 0.69
-Alias29MEval1301,913,unknown,b:density 0.63
-Alias29MEval2200,1129,unknown,b:density 0.69
-Alias29MEval2201,865,unknown,b:density 0.60
-Alias29MEval2300,1143,unknown,b:density 0.69
-Alias29MEval2301,913,unknown,b:density 0.63
-Alias29MEval3101,1401,unknown,b:density 0.75
-Alias29MEval3102,1177,unknown,b:density 0.70
-Alias29MEval3103,1070,unknown,b:density 0.67
-Alias29MEval3200,1045,unknown,b:density 0.66
-Alias29MEval3201,945,unknown,b:density 0.61
-Alias29MEval3300,1060,unknown,b:density 0.66
-Alias29MEval3301,975,unknown,b:density 0.63
-Alias29MEval3302,936,unknown,b:density 0.61
-Alias29MEval4101,1431,unknown,b:density 0.76
-Alias29MEval4102,1194,unknown,b:density 0.70
-Alias29MEval4103,1092,unknown,b:density 0.67
-Alias29MEval4200,1060,unknown,b:density 0.66
-Alias29MEval4201,961,unknown,b:density 0.62
-Alias29MEval4202,921,unknown,b:density 0.60
-Alias29MEval4300,1080,unknown,b:density 0.67
-Alias29MEval4301,1001,unknown,b:density 0.64
-Alias29MEval4302,960,unknown,b:density 0.62
-Alias29MEval4401,1729,unknown,b:density 0.80
-Alias29MEval4402,1352,unknown,b:density 0.79
-Alias29MEval5101,1437,unknown,b:density 0.76
-Alias29MEval5102,1198,unknown,b:density 0.71
-Alias29MEval5103,1097,unknown,b:density 0.68
-Alias29MEval5200,1065,unknown,b:density 0.66
-Alias29MEval5201,965,unknown,b:density 0.62
-Alias29MEval5202,925,unknown,b:density 0.60
-Alias29MEval5300,1086,unknown,b:density 0.67
-Alias29MEval5301,1004,unknown,b:density 0.64
-Alias29MEval5302,965,unknown,b:density 0.62
-Alias29MEval5401,1733,unknown,b:density 0.80
-Alias29MEval5402,1356,unknown,b:density 0.79
-Alias29PinWeightData,22376,unknown,b:density 0.97; d:family name
-Alias29Pooled,14137,unknown,b:density 0.93
 Alias29PortPairTab,90143,unknown,b:density 0.99
 Alias29SearchCost,103391,unknown,b:density 0.96
 Alias29Sections,124257,unknown,b:density 0.79
 Alias29Signing,5663,alias29_signing.py,"a:header ""Generated by"""
-Alias29WaveGaps,11191,unknown,b:density 0.65
-Alias29WaveNumbers,13849,unknown,b:density 0.84
-Alias29Weights,3862,unknown,b:density 0.79
-AllMean,2230,unknown,b:density 0.74
-DirectTable,2931,unknown,d:family name
-ExitData,6890,unknown,b:density 0.96; d:family name
-Isolated,9929,unknown,b:density 0.84
-Joint,3280,unknown,b:density 0.64
-LatestWide,19399,rootextensions/generate.py,"a:header ""Generated by"""
-Ledger,1383,unknown,b:density 0.61
-MorePairs,116213,unknown,b:density 0.99
-PairBatch0,28662,unknown,b:density 0.98
-PairBatch1,16774,unknown,b:density 0.97
-PairBatch2,20943,unknown,b:density 0.97
-PairBatch3,17983,unknown,b:density 0.97
-PairBatch4,12518,unknown,b:density 0.95
-PairNumbers,12120,unknown,b:density 0.97
-PairTable,12004,unknown,b:density 0.84; d:family name
-PriceBounds,3802,unknown,b:density 0.76
-RepairTerminal,1783,unknown,b:density 0.63
-RootGuardCertEval,2568,unknown,b:density 0.68
-RootGuardCertTables,10036,unknown,b:density 0.89
-Second,17307,unknown,b:density 0.84
-Shares,4502,unknown,b:density 0.81
-TightCoverage,3586,unknown,b:density 0.63
 Uniform2753SidesG01,1673,Uniform2753SidesGen.py,"a:header ""Generated by""; d:family name"
 Uniform2753SidesG02,1674,Uniform2753SidesGen.py,"a:header ""Generated by""; d:family name"
 Uniform2753SidesG03,1675,Uniform2753SidesGen.py,"a:header ""Generated by""; d:family name"
@@ -600,9 +467,6 @@ Uniform2754LateRateBankB2,48967,Uniform2754LateRateBankRows.py,"a:header ""Regen
 Uniform2754LateRateBankB3,212765,Uniform2754LateRateBankRows.py,"a:header ""Regenerate with `Uniform2754LateRateBankRows.py""; b:density 0.89; c:size 212,765"
 Uniform2754LateRateBankB4,335593,Uniform2754LateRateBankRows.py,"a:header ""Regenerate with `Uniform2754LateRateBankRows.py""; b:density 0.90; c:size 335,593"
 Uniform2754LateRateBankB5,342853,Uniform2754LateRateBankRows.py,"a:header ""Regenerate with `Uniform2754LateRateBankRows.py""; b:density 0.91; c:size 342,853"
-Uniform2754OrdinaryGapLimits,13510,unknown,b:density 0.78
-Uniform2754OrdinaryHistoryFees,1968,unknown,b:density 0.62
-Uniform2754OrdinaryPrices,7913,unknown,b:density 0.92
 Uniform2754OutsideTripleDepleteTable,25989,unknown,b:density 0.97; d:family name
 Uniform2754OutsideTripleDepleteWholeTable,58797,unknown,b:density 0.98; d:family name
 Uniform2754OutsideTripleEdgeTable,55901,unknown,b:density 0.96; d:family name
@@ -2079,4 +1943,3 @@ Uniform2754WorkerProfileFitRows92,2294,unknown,b:density 0.92; d:family name
 Uniform2754WorkerProfileFitRows94,4025,unknown,b:density 0.95; d:family name
 Uniform2754WorkerProfileFitRows96,2037,unknown,b:density 0.91; d:family name
 Uniform2754WorkerProfileFitRows98,2340,unknown,b:density 0.92; d:family name
-Weights,6510,unknown,b:density 0.94
